@@ -19,6 +19,10 @@ I'm a Senior AI Engineer in ST Engineering's R&D division in Singapore, with a M
 - [Realtime meeting summarizer](https://github.com/suryaansh2002/realtime-meeting-summarizer): a Chrome extension that transcribes and summarises live meetings
 - [Distributed maze game](https://github.com/suryaansh2002/distributed-maze-game): a multiplayer Java game that keeps going when its server crashes
 
+## Writing
+
+- [A 1B model beat a 120B model at regex. Here is where it fails.](https://www.suryaanshrathinam.com/writing/regex-llama-1b)
+
 ## Contact
 
 [suryaanshrathinam.com](https://www.suryaanshrathinam.com) · [LinkedIn](https://www.linkedin.com/in/suryaanshrathinam/) · suryaansh2002@gmail.com
