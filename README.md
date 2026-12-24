@@ -1,53 +1,24 @@
-# Hi 👋, I'm Suryaansh Rathinam
+# Suryaansh Rathinam
 
-### Senior AI Engineer building agentic AI & LLM systems in production
+I build agent and LLM infrastructure: serving, guardrails and evals.
 
-- 🔭 Currently a **Senior AI Engineer at ST Engineering's R&D division**,
-  working on agentic AI systems, LLM guardrails, and generative UI
-- 🎓 MComp (AI Specialisation), National University of Singapore
-- 🧪 Background spans production AI (meeting-intelligence platforms, speech +
-  NL2SQL systems, credit-risk research) and full-stack engineering
-- 📝 3 peer-reviewed publications (IEEE Access, IOP, Springer CCIS) and a
-  research internship at IIT Kharagpur
-- 💬 Ask me about agentic systems, RAG, LLM fine-tuning, or shipping ML in
-  production
-- 🌐 Portfolio & full project list: [suryaanshrathinam.com](https://www.suryaanshrathinam.com/)
-- 📫 suryaansh2002@gmail.com
+I'm a Senior AI Engineer in ST Engineering's R&D division in Singapore, with a Masters in AI from NUS.
 
-### Featured projects
+## Projects
 
-- **[regex-llama-1b](https://github.com/suryaansh2002/regex-llama-1b)** —
-  LoRA fine-tuned Llama-3.2-1B for natural-language → regex generation;
-  outperformed gpt-oss-120b and Llama-3-70B on the in-distribution eval set,
-  trained in ~13 minutes on a single MacBook (MLX)
-- **[Gmail RAG](https://github.com/suryaansh2002/gmail-rag)** — full-stack RAG
-  app for querying your own Gmail in natural language (OAuth-secured
-  ingestion, Pinecone, local Ollama LLM, FastAPI + Next.js)
-- **[Real-Time Meeting Summarizer](https://github.com/suryaansh2002/real_time_meeting_sumarizer)** —
-  Chrome extension + FastAPI backend that transcribes live meeting audio
-  (Whisper), summarizes with Mistral-7B, and extracts speakers + action items
-- **[Distributed Treasure Hunt Game](https://github.com/suryaansh2002/cs5223-A1)** —
-  fault-tolerant multiplayer game server in Java, with primary-backup
-  architecture and RMI/TCP messaging to survive player and server crashes
-  mid-game (NUS distributed systems coursework)
-- **[IRCTC Tatkal Automation](https://github.com/suryaansh2002/IRCTC_Tatkal)** —
-  booking automation for India's famously oversubscribed train ticketing
-  window
+**[regex-llama-1b](https://github.com/suryaansh2002/regex-llama-1b)**: a 1B model I fine-tuned on a MacBook to turn English into regular expressions. It passed 50.2% of a 566-example test, against 33.9% for GPT-OSS-120B. The win holds only for the kind of descriptions it was trained on, and the README shows where it fails.
 
-### Connect
-<a href="https://linkedin.com/in/suryaanshrathinam" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+**[RydeResolve](https://github.com/suryaansh2002/ryde-resolve)**: settles ride-hailing disputes as a hearing, with one AI arguing for each side and a third judging. Plain code decides what goes to a person. It handled all 22 of its labelled synthetic cases correctly. Built with [Shivansh Srivastava](https://github.com/shiv0112) for a Tencent Cloud hackathon.
 
-### Core stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
+**[AI Digest](https://github.com/suryaansh2002/ai-news-digest)**: reads 32 AI news sources each day, ranks every item, and sends me the few worth reading. It runs on free model tiers.
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=suryaansh2002)
+### Earlier work
+
+- [AI Task Manager](https://github.com/suryaansh2002/ai-task-manager): manage tasks by REST, by chatting with an agent, or from any MCP client
+- [Gmail RAG](https://github.com/suryaansh2002/gmail-rag): ask questions of your own inbox, with a local model
+- [Realtime meeting summarizer](https://github.com/suryaansh2002/realtime-meeting-summarizer): a Chrome extension that transcribes and summarises live meetings
+- [Distributed maze game](https://github.com/suryaansh2002/distributed-maze-game): a multiplayer Java game that keeps going when its server crashes
+
+## Contact
+
+[suryaanshrathinam.com](https://www.suryaanshrathinam.com) · [LinkedIn](https://www.linkedin.com/in/suryaanshrathinam/) · suryaansh2002@gmail.com
