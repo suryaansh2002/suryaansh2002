@@ -14,7 +14,6 @@ I'm a Senior AI Engineer in ST Engineering's R&D division in Singapore, with a M
 
 ### Earlier work
 
-- [AI Task Manager](https://github.com/suryaansh2002/ai-task-manager): manage tasks by REST, by chatting with an agent, or from any MCP client
 - [Gmail RAG](https://github.com/suryaansh2002/gmail-rag): ask questions of your own inbox, with a local model
 - [Realtime meeting summarizer](https://github.com/suryaansh2002/realtime-meeting-summarizer): a Chrome extension that transcribes and summarises live meetings
 - [Distributed maze game](https://github.com/suryaansh2002/distributed-maze-game): a multiplayer Java game that keeps going when its server crashes
